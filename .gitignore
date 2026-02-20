@@ -1,0 +1,25 @@
+# Data
+data/
+*.tar.gz
+*.pkl
+__pycache__/
+*.pyc
+
+# Models (optional, but usually good to ignore large binaries, keeping for now as they are smallish baselines or we can ignore)
+# models/*.pkl
+# models/*.pth
+# For this portfolio, we might want to include the baselines if small, but let's ignore large ones.
+models/nb_model.pkl
+models/svm_model.pkl
+models/tfidf_vectorizer.pkl
+models/mlp_model.pth
+models/autoencoder_model.pth
+
+# Logs
+*.txt
+*.log
+
+# Environment
+.env
+venv/
+env/
